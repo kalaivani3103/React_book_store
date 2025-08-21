@@ -1,0 +1,95 @@
+{
+  "books": [
+    {
+      "id": "SKU101",
+      "name": "React Js",
+      "price": 300,
+      "image": "/ReactJSImage.png",
+      "quantity": 0,
+      "inventory": 1,
+      "description": "React Js is a comprehensive guide for learners and professionals.",
+      "rating": 4.5
+    },
+    {
+      "id": "SKU102",
+      "name": "Java",
+      "price": 400,
+      "image": "/JavaImage.png",
+      "quantity": 0,
+      "inventory": 83,
+      "description": "Java is a comprehensive guide for learners and professionals.",
+      "rating": 4.5
+    },
+    {
+      "id": "SKU103",
+      "name": "Angular",
+      "price": 350,
+      "image": "/AngularImage.png",
+      "quantity": 0,
+      "inventory": 0,
+      "description": "Angular is a comprehensive guide for learners and professionals.",
+      "rating": 4.5
+    },
+    {
+      "id": "SKU104",
+      "name": "Data Structure",
+      "price": 300,
+      "image": "/DataStructureImage.png",
+      "quantity": 0,
+      "inventory": 100,
+      "description": "Data Structure is a comprehensive guide for learners and professionals.",
+      "rating": 4.5
+    },
+    {
+      "id": "SKU105",
+      "name": "Python",
+      "price": 250,
+      "image": "/PythonImage.png",
+      "quantity": 0,
+      "inventory": 100,
+      "description": "Python is a comprehensive guide for learners and professionals.",
+      "rating": 4.5
+    },
+    {
+      "id": "SKU106",
+      "name": "C Programming",
+      "price": 500,
+      "image": "/CProgramImage.png",
+      "quantity": 0,
+      "inventory": 100,
+      "description": "C Programming is a comprehensive guide for learners and professionals.",
+      "rating": 4.5
+    },
+    {
+      "id": "SKU107",
+      "name": "MySQL",
+      "price": 400,
+      "image": "/MySQLImage.png",
+      "quantity": 0,
+      "inventory": 100,
+      "description": "MySQL is a comprehensive guide for learners and professionals.",
+      "rating": 4.5
+    }
+  ],
+  "users": [
+    {
+      "userName": "Kalaivani",
+      "userEmail": "rkalaivani@gmail.com",
+      "userPhone": "09092467720",
+      "userAddress": "Sholinganallur",
+      "userPassword": "kalaivani31",
+      "userConfirmPassword": "kalaivani31",
+      "id": "19f9"
+    },
+    {
+      "id": "965c",
+      "userName": "Geetha",
+      "userEmail": "geetha@gmail.com",
+      "userPhone": "09092467720",
+      "userAddress": "Navalur",
+      "userPassword": "kalaivani31",
+      "userConfirmPassword": "kalaivani31"
+    }
+  ],
+  "carts": []
+}
